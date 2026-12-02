@@ -1,0 +1,29 @@
+# DocSign Host Controller - Python dependencies
+# Install with:  pip install -r requirements.txt
+# Target platform: Windows (DirectShow cameras, ctypes.windll). Python 3.9+ recommended.
+# tkinter ships with the standard Python installer (tick "tcl/tk" when installing).
+
+# GUI
+customtkinter>=5.2.0
+
+# Camera capture and image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# WebRTC video streaming (installs PyAV "av" and aioice automatically)
+aiortc>=1.6.0
+av>=10.0.0
+
+# Signalling server connection
+websockets>=12.0
+
+# GRBL plotter serial link and backend HTTP calls
+pyserial>=3.5
+requests>=2.31.0
+
+# Friendly camera names in the dropdown (Windows only)
+pygrabber>=0.2; sys_platform == "win32"
+comtypes>=1.2.0; sys_platform == "win32"
+cv2-enumerate-cameras>=1.1.0; sys_platform == "win32"
+
+python-dotenv>=1.2.4
